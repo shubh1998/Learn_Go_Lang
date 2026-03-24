@@ -8,13 +8,15 @@ go mod init <project_name or github url>
 ----
 
 2. Below command ensures your go.mod file matches the source code in your module by adding missing dependencies and removing unnecessary ones. It also adds the necessary checksums to the `go.sum` file.
+This cmd just work like `npm i` that helps to install missing dependencies 
+The go mod tidy command ensures that the project's go.mod and go.sum files accurately reflect the actual dependencies used in the source code. 
 ```
 go mod tidy
 ```
 
 ----
 
-3. Below cmd used to retrieve or update specific dependencies, this command downloads the module and records its checksum in the `go.sum` file. Helps to add third party dependency like npm. 
+1. Below cmd used to retrieve or update specific dependencies, this command downloads the module and records its checksum in the `go.sum` file. Helps to add third party dependency like npm. 
 ```
 go get <package_name>
 ```
