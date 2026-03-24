@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Buy groceries",
+        "completed": false,
+        "created_at": "2024-06-01T10:00:00Z",
+        "updated_at": "2024-06-01T10:00:00Z"
+    },
+    {
+        "id": 2,
+        "title": "Learn Go programming",
+        "completed": true,
+        "created_at": "2024-06-01T10:00:00Z",
+        "updated_at": "2024-06-01T10:00:00Z"
+    },
+    {
+        "id": 4,
+        "title": "Need to submit Q2 targets at Infobeans",
+        "completed": true,
+        "created_at": "2026-03-18T12:35:48+05:30",
+        "updated_at": "2026-03-18T12:36:45+05:30"
+    }
+]
